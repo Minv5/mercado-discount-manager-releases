@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-27",
+  "note": "美客多活动管家远程授权吊销名单：将需要吊销的机器码填入 revoked_mids，或将激活码 SHA-256 填入 revoked_code_hashes 即可远程封禁。",
+  "revoked_mids": [],
+  "revoked_code_hashes": []
+}
