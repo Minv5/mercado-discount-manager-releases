@@ -84,6 +84,8 @@ flowchart LR
 
 > **Overview**: A financial-terminal landing view consolidating 7/14/30-day multi-store sales, profitability, 5-site traffic, reputation health, ad spend, and urgent action items.
 
+![Overview Dashboard](screenshots/01_overview.png)
+
 * **Synchronized Dual-Track Revenue & 5-Site Visits Chart**: Displays daily order volume, CNY net proceeds, and CNY net profit alongside toggleable daily visit curves for Mexico, Brazil, Chile, Colombia, and Argentina with multi-store filtering.
 * **5-Site Dual Analog/Digital Clocks**: Live local time dials for all 5 Latin American markets with automatic day/night indicators and relative calendar-day tags.
 * **5-Site Listing Donut Chart**: Instant distribution of active listings across marketplaces.
@@ -95,6 +97,8 @@ flowchart LR
 ### 2. 📝 Listing Vault (Local Product Vault & CBT Publisher)
 
 > **Overview**: A local high-speed staging hub featuring a responsive **Product Card Grid** for rapid sourcing prep, bulk editing, AI copy optimization, multi-store CBT publishing, and live online write-back.
+
+![Listing Vault Card Grid](screenshots/02_listing_vault.png)
 
 * **Multi-Source Intake & Multi-Dimensional Search**: Create manually, batch-import via Excel/CSV, import purchase costs, or clone existing items; filter by store, site, status, date ranges, custom groups, language-aware cross-lingual title search (ZH/ES/PT/EN), item/CBT IDs, category, price/cost/profit/weight ranges, dimensions, and variants.
 * **Visual Product Card Stream**: Compact cards showing thumbnails, variant badges, marketplace tags, quick-copy IDs, Price / Cost / Profit tiles (with negative-margin alerts), weight/dimensions, and variant drill-down.
@@ -111,6 +115,8 @@ flowchart LR
 
 > **Overview**: Centralized operational console for live multi-store listings, uniting automated inventory sync, compliance diagnostics, profit simulation, review monitoring, market trends, and bulk zombie-listing cleanup.
 
+![Online Items Console](screenshots/03_online_items.png)
+
 * **Live Multi-Store Catalog Table**: Filter by store, site, status (including low-stock alerts), and multi-term search; inspect SKU, list price, official net proceeds, stock, and unit net profit; batch pause, permanently delete, or export UTF-8 CSV reports.
 * **Tencent Docs & Excel/CSV Stock Sync**: Reads public Tencent Docs sheets or local spreadsheets directly to plan zero-stock pauses, restocks, and quantity updates, with support for **scheduled daily automated stock syncing**.
 * **Official Infraction Audit & Fee Calculator**: Fetches live official moderation/infraction causes with one-click item jump; calculates live marketplace commission fees, net profit, and break-even pricing.
@@ -118,11 +124,15 @@ flowchart LR
 * **Official Site Trends**: Pulls Mercado Libre's official Top 50 trending search keywords across all 5 core sites with one-click browser jump to inspect competitor pricing.
 * **Embedded Item Compliance & Cleaner Engine**: Scans catalogs by total visits (0 / ≤ 5 / ≤ 10 / ≤ 20), listing quality score, listing age grace period, and policy/moderation subtypes; supports draft caching, 0-visit ID copy/export, guarded full-store wipe mode, and high-concurrency batch deletion.
 
+![Item Compliance & Cleaner](screenshots/04_item_cleaner.png)
+
 ---
 
 ### 4. 🚚 Order Management (Fulfillment, SLA & Profit Accounting)
 
 > **Overview**: Cross-border fulfillment console combining China-holiday CBT handling countdowns, live FX conversion, per-order profit settlement, barcode-safe SKU label stamping, and dispatch exports.
+
+![Order Management & Profit Settlement](screenshots/05_orders.png)
 
 * **CBT Handling SLA Calendar**: Built-in 2025–2027 Chinese public holidays and adjusted weekend workdays (plus custom exemption dates) combined with listing lead times to compute accurate dispatch countdowns.
 * **Per-Order Financial & Profit Settlement**: Combines official gross amount, sale fee, shipping cost, and live FX rates with SKU purchase costs and store label fees to calculate CNY net proceeds, net profit, and cost margin; manual per-order cost overrides lock safely against automated overwrites.
@@ -134,6 +144,8 @@ flowchart LR
 ### 5. 🏷️ Promotions Center (Promo Matrix, Net-Proceeds Math & BuyBox)
 
 > **Overview**: Dedicated promotion and pricing engine covering official deals, lightning deals, DOD, marketplace campaigns, and seller campaigns—built around authoritative net-proceeds math and anti-loss safeguards.
+
+![Item Promotions Matrix](screenshots/06_promotions.png)
 
 * **Authoritative Net-Proceeds Pricing Engine**: Reads official payout, fixed shipping cost, and fee-rate breakdown to back-calculate deal prices while protecting shipping in full, automatically flagging in-promotion price lock inconsistencies and skipping ineligible items.
 * **Multi-Mode Bulk Execution & Targeted ID Ops**: Supports Auto-Detect, Bulk Enroll, Bulk Update, and Bulk Cancel across stores, sites, seller campaigns, and official deals—plus seller campaign creation, item promotion lookup, targeted ID actions, and optional **auto-shutdown after completion**.
@@ -147,6 +159,8 @@ flowchart LR
 
 > **Overview**: Cross-store Mercado Libre Product Ads console linking ad metrics with real product costs and BuyBox status to cut wasted spend and scale profitable listings.
 
+![Product Ads Management & Diagnostics](screenshots/07_ads.png)
+
 * **Full-Funnel Ad KPIs**: Aggregates 7–90 day active campaigns, impressions, clicks, CTR, spend, CPC, units sold, CVR, ad sales, ACOS, and ROAS.
 * **Automated 5-Tier Item Diagnostics**: Flags every advertised item as `🔴 Bleeding (Spend, 0 Units)`, `🟡 High ACOS`, `🟢 Healthy ROI`, `🔵 Observing`, or `⚪ No Impressions`—with **one-click pause for bleeding items**.
 * **True Post-Ad Net Profit (CNY)**: Combines ad spend, ad sales, SKU cost, label fee, and live FX rates to show true profitability after advertising costs.
@@ -157,6 +171,8 @@ flowchart LR
 ### 7. 💬 Service Center (Multilingual Support, Auto-Reply & Claims)
 
 > **Overview**: Unified inbox for **Pre-Sales Questions**, **Post-Sales Messages**, and **Dispute Claims** with real-time ES/PT ↔ ZH translation, night-shift automation, and dispute risk controls.
+
+![Service Center Multilingual Hub](screenshots/08_service_center.png)
 
 * **Three-in-One Inbox**: Filter by channel, store, site, and unread/pending status; view and upload image attachments; jump directly to linked orders or online listings; send quickly via `Ctrl+Enter`.
 * **Real-Time Bi-Directional Translation**: Automatically translates Spanish and Portuguese buyer messages into Chinese; compose replies in Chinese and translate into localized target-site Spanish or Portuguese with one click.
@@ -170,6 +186,8 @@ flowchart LR
 ### 8. 📱 WeChat Mini Program & 24/7 OpenWrt Router Worker
 
 > **Overview**: Mobile ERP companion and ultra-lightweight always-on relay so your stores remain monitored and actionable even when your computer is off.
+
+![WeChat Mini Program & 24/7 Router Worker](screenshots/09_miniapp.png)
 
 * **WeChat Mini Program (4 Core Pages)**:
   * *Workspace*: Multi-store & multi-site filters, Today / Week / Month (Beijing Time) sales, order count, pending shipments, net proceeds & real profit, plus red-dot counters for QA, Messages, Claims, and 24h Expiring Promos;
